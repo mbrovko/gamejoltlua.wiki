@@ -48,7 +48,7 @@ No matter which method did you choose, the resulting table is formatted like thi
 Example:
 
 ```lua
--- printing a difficulty of first trophy we've just got
+-- printing a difficulty of first trophy in the list
 local trophies = GJ.fetchAllTrophies()
 print(trophies[1].difficulty)
 ```
