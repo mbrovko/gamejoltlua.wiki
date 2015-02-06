@@ -1,5 +1,6 @@
 # General
 A Cloud-based Data Storage storage system.
+
 The Data Store is limited to 16MB per key.
 
 For all functions following, you should whether you want to manipulate on global data storage or user's own one.
