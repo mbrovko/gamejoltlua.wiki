@@ -1,4 +1,4 @@
-[Home](/Home)  
+[Home](Home)  
 [Users](/Users)  
 [Sessions](/Sessions)  
 [Trophies](/Trophies)  
