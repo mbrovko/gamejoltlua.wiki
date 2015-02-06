@@ -1,7 +1,7 @@
 # General
 Trophies come in four materials: Bronze, Silver, Gold and Platinum. This is to reflect how difficult it is to achieve a trophy. A bronze trophy should be easy to achieve whereas a platinum trophy should be very hard to achieve.
 
-On Game Jolt, Trophies are always listed in in order from most easily achievable to most difficult.
+On Game Jolt, trophies are always listed in order from most easily achievable to most difficult.
 
 You can also tag trophies on the site as "secret." This is where a trophy's image and description is not visible until a gamer has achieved it.
 
@@ -21,7 +21,7 @@ You can get info about specific trophy:
 local trophyInfo = GJ.fetchTrophy(trophyID)
 ```
 
-Or fetch trophies with specific status (only ones that user already achieved or not).
+Or fetch trophies with specific status (*false* is for trophies that user hasn't achieved yet, *true* for those that user already got).
 
 The result is array of tables.
 
