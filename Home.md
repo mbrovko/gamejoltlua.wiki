@@ -1,6 +1,6 @@
 # Home
 
-Welcome.
+Welcome. Take a look at navigation bar to.. well, navigate between the pages.
 
 #Usage
 
