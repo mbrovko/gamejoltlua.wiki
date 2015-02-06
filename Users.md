@@ -3,7 +3,7 @@ Your games do not authenticate users by using their username and password combin
 
 Usernames only contain alphanumeric characters, hyphens and underscores.
 
-# Authenticating user's info
+# Authentication
 Authenticates the user's information. This should be done before you make any calls for the user, to make sure that the user's credentials (username/token) are valid.
 
 Example:
