@@ -16,6 +16,8 @@ You can also check if user is authenticated using GJ.isLoggedIn
 local ready = GJ.isLoggedIn
 ```
 
+Make sure you logged in successfully before you start playing with trophies, scores, etc.
+
 # Fetching user's info
 There are two ways to fetch information about specific user.
 
