@@ -18,6 +18,7 @@ Sets data in the Data Store.
 ```lua
 local success = GJ.setData(key, data, isGlobal)
 ```
+You can also use GJ.setBigData which is aimed to send larger chunks of data (is using POST instead of GET).
 
 # Updating a data
 Updates data in the Data Store.
