@@ -18,6 +18,18 @@ local ready = GJ.isLoggedIn
 
 Make sure you logged in successfully before you start playing with trophies, scores, etc.
 
+You can also get user credentials from file that gamejolt.lua automatically creates if user's using Quick Play.
+
+```lua
+local success, username, token = GJ.getCredentials(directory)
+```
+
+When authentication is done, you can get username and token in any time using GJ.username and GJ.userToken, like this:
+
+```lua
+print("The username is " .. GJ.username .. " and token is " .. GJ.userToken)
+```
+
 # Fetching user's info
 There are two ways to fetch information about specific user.
 
